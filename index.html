@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crusty Crumble | Baked Goods Order</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-box">
+        <img
+          src="./images/CrustyCrumble.png"
+          alt="Crusty Crumble Logo"
+          class="brand-logo"
+        />
+      </div>
+      <div class="header-copy">
+        <h1>Crusty Crumble</h1>
+        <p class="header-sub">Small-batch breads, cookies, and pastries made with care.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="order-cta-banner" aria-label="Start Order">
+      <p class="cta-text">Ready to reserve your freshly baked treats?</p>
+      <button type="button" id="open-order-btn" class="btn-order-now">Order Now</button>
+    </section>
+
+    <section id="order-section" class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Order Request</h2>
+
+      <form id="order-form" novalidate>
+        <div class="form-group">
+          <label for="customer-name">Full Name</label>
+          <input
+            type="text"
+            id="customer-name"
+            name="customerName"
+            placeholder="e.g., Shaina Coloma"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="contact-number">Mobile Number</label>
+          <input
+            type="tel"
+            id="contact-number"
+            name="contactNumber"
+            placeholder="e.g., 0917-123-4567"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="baked-item">Baked Good</label>
+          <select id="baked-item" name="bakedItem" required>
+            <option value="" disabled selected>Choose a baked item</option>
+            <option value="Classic Sourdough Loaf">Classic Sourdough Loaf</option>
+            <option value="Brown Butter Chocolate Chip Cookies (Box of 6)">Brown Butter Chocolate Chip Cookies (Box of 6)</option>
+            <option value="Cinnamon Brioche Rolls (Box of 4)">Cinnamon Brioche Rolls (Box of 4)</option>
+            <option value="Almond Croissant">Almond Croissant</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="order-quantity">Quantity (1–12)</label>
+          <input
+            type="number"
+            id="order-quantity"
+            name="orderQuantity"
+            min="1"
+            step="1"
+            placeholder="e.g., 2"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="pickup-date">Pickup Date</label>
+          <input
+            type="date"
+            id="pickup-date"
+            name="pickupDate"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Order</button>
+      </form>
+
+      <section
+        id="feedback-area"
+        class="feedback hidden"
+        aria-live="polite"
+      ></section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Crusty Crumble &hearts; By: Shaina Reign Coloma</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
